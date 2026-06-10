@@ -5,5 +5,6 @@ uniform samplerCube u_skybox;
 
 void main() {
     vec3 col = textureCube(u_skybox, v_dir).rgb;
-    gl_FragColor = vec4(col * 0.75, 1.0);
+    col = pow(col, vec3(1.15));
+    gl_FragColor = vec4(col * 0.95, 1.0);
 }

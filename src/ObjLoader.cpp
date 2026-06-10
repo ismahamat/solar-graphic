@@ -92,6 +92,7 @@ bool loadObjMesh(const std::string& objPath, Mesh& mesh) {
         mesh.material.diffuseTexture = m.diffuse_texname;
         if (!mesh.material.diffuseTexture.empty()) {
             mesh.diffuseTex = loadTexture2D(baseDir + mesh.material.diffuseTexture, true);
+            mesh.material.hasDiffuseTexture = true;
         }
     }
 
