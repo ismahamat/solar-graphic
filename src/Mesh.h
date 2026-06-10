@@ -17,6 +17,7 @@ struct Material {
     glm::vec3 specular = glm::vec3(0.2f);
     float shininess = 32.0f;
     std::string diffuseTexture;
+    bool hasDiffuseTexture = false;
 };
 
 class Mesh {

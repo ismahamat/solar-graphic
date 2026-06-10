@@ -1,28 +1,76 @@
 newmtl sun
-Ka 0.800 0.350 0.050
-Kd 1.000 0.550 0.120
-Ks 0.300 0.180 0.050
+Ka 0.850 0.380 0.060
+Kd 1.000 0.580 0.120
+Ks 0.250 0.120 0.030
 Ns 12.000
-map_Kd ../textures/sun.ppm
+map_Kd ../textures/2k_sun.jpg
+
+newmtl mercury
+Ka 0.060 0.055 0.050
+Kd 0.450 0.420 0.380
+Ks 0.080 0.080 0.080
+Ns 14.000
+map_Kd ../textures/2k_mercury.jpg
+
+newmtl venus
+Ka 0.120 0.090 0.045
+Kd 0.820 0.620 0.300
+Ks 0.180 0.140 0.090
+Ns 20.000
+map_Kd ../textures/2k_venus_surface.jpg
 
 newmtl earth
-Ka 0.050 0.080 0.120
-Kd 0.350 0.750 1.000
-Ks 0.250 0.280 0.300
+Ka 0.040 0.070 0.100
+Kd 0.340 0.720 1.000
+Ks 0.220 0.250 0.280
 Ns 48.000
-map_Kd ../textures/earth.ppm
+map_Kd ../textures/2k_earth_daymap.jpg
+
+newmtl moon
+Ka 0.080 0.080 0.080
+Kd 0.550 0.550 0.520
+Ks 0.350 0.350 0.350
+Ns 64.000
+map_Kd ../textures/2k_moon.jpg
 
 newmtl mars
 Ka 0.100 0.035 0.020
 Kd 0.780 0.280 0.150
-Ks 0.180 0.100 0.080
-Ns 24.000
-map_Kd ../textures/mars.ppm
+Ks 0.160 0.080 0.050
+Ns 22.000
+map_Kd ../textures/2k_mars.jpg
 
 newmtl jupiter
-Ka 0.130 0.090 0.050
+Ka 0.120 0.090 0.050
 Kd 0.900 0.620 0.350
-Ks 0.250 0.200 0.140
+Ks 0.220 0.180 0.120
 Ns 18.000
-map_Kd ../textures/jupiter.ppm
+map_Kd ../textures/2k_jupiter.jpg
 
+newmtl saturn
+Ka 0.130 0.100 0.060
+Kd 0.860 0.700 0.420
+Ks 0.200 0.170 0.120
+Ns 18.000
+map_Kd ../textures/2k_saturn.jpg
+
+newmtl saturn_ring
+Ka 0.080 0.065 0.045
+Kd 0.700 0.580 0.360
+Ks 0.120 0.100 0.080
+Ns 10.000
+map_Kd ../textures/2k_saturn_ring_alpha.png
+
+newmtl uranus
+Ka 0.040 0.080 0.090
+Kd 0.380 0.820 0.860
+Ks 0.200 0.280 0.320
+Ns 38.000
+map_Kd ../textures/2k_uranus.jpg
+
+newmtl neptune
+Ka 0.025 0.040 0.100
+Kd 0.180 0.340 0.820
+Ks 0.240 0.280 0.380
+Ns 52.000
+map_Kd ../textures/2k_neptune.jpg
